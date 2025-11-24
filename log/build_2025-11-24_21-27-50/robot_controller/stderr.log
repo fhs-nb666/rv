@@ -1,0 +1,4 @@
+[01m[K/home/fhs/rv/src/robot_controller/src/controller_node.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse ControllerNode::handle_goal(const GoalUUID&, std::shared_ptr<const robot_interfaces::action::Collect_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/fhs/rv/src/robot_controller/src/controller_node.cpp:24:36:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   24 |     [01;35m[Kconst rclcpp_action::GoalUUID &uuid[m[K,
+      |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K

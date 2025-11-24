@@ -1,0 +1,83 @@
+[0.014s] Invoking command in '/home/fhs/rv/build/robot_tracker': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fhs/rv/src/robot_tracker -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/fhs/rv/install/robot_tracker
+[0.074s] -- The C compiler identification is GNU 11.4.0
+[0.143s] -- The CXX compiler identification is GNU 11.4.0
+[0.153s] -- Detecting C compiler ABI info
+[0.235s] -- Detecting C compiler ABI info - done
+[0.242s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.242s] -- Detecting C compile features
+[0.243s] -- Detecting C compile features - done
+[0.245s] -- Detecting CXX compiler ABI info
+[0.335s] -- Detecting CXX compiler ABI info - done
+[0.342s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.342s] -- Detecting CXX compile features
+[0.343s] -- Detecting CXX compile features - done
+[0.344s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.726s] -- Found Python3: /home/fhs/anaconda3/bin/python3 (found version "3.12.2") found components: Interpreter 
+[0.828s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.864s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.868s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.875s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.886s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.900s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.939s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.941s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.040s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.069s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.112s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.121s] -- Looking for pthread.h
+[1.209s] -- Looking for pthread.h - found
+[1.209s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.297s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.299s] -- Found Threads: TRUE  
+[1.350s] -- Found robot_interfaces: 0.0.0 (/home/fhs/rv/install/robot_interfaces/share/robot_interfaces/cmake)
+[1.402s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.481s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.583s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.583s] -- Configured cppcheck include dirs: /home/fhs/rv/src/robot_tracker/include
+[1.583s] -- Configured cppcheck exclude dirs and/or files: 
+[1.584s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.584s] -- Added test 'lint_cmake' to check CMake code style
+[1.585s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.586s] -- Added test 'uncrustify' to check C / C++ code style
+[1.586s] -- Configured uncrustify additional arguments: 
+[1.586s] -- Added test 'xmllint' to check XML markup files
+[1.587s] -- Configuring done
+[1.596s] -- Generating done
+[1.598s] [33mCMake Warning:
+[1.598s]   Manually-specified variables were not used by the project:
+[1.598s] 
+[1.598s]     PYTHON_EXECUTABLE
+[1.598s] 
+[1.598s] [0m
+[1.600s] -- Build files have been written to: /home/fhs/rv/build/robot_tracker
+[1.610s] Invoked command in '/home/fhs/rv/build/robot_tracker' returned '0': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake /home/fhs/rv/src/robot_tracker -DPYTHON_EXECUTABLE=/usr/bin/python3 -DCMAKE_INSTALL_PREFIX=/home/fhs/rv/install/robot_tracker
+[1.612s] Invoking command in '/home/fhs/rv/build/robot_tracker': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fhs/rv/build/robot_tracker -- -j20 -l20
+[1.668s] [ 33%] [32mBuilding CXX object CMakeFiles/tracker_node.dir/src/tracker_node.cpp.o[0m
+[1.669s] [ 66%] [32mBuilding CXX object CMakeFiles/tracker_node.dir/src/kalman_filter.cpp.o[0m
+[10.962s] [100%] [32m[1mLinking CXX executable tracker_node[0m
+[11.510s] [100%] Built target tracker_node
+[11.522s] Invoked command in '/home/fhs/rv/build/robot_tracker' returned '0': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fhs/rv/build/robot_tracker -- -j20 -l20
+[11.524s] Invoking command in '/home/fhs/rv/build/robot_tracker': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fhs/rv/build/robot_tracker
+[11.534s] -- Install configuration: ""
+[11.534s] -- Installing: /home/fhs/rv/install/robot_tracker/lib/robot_tracker/tracker_node
+[11.537s] -- Set runtime path of "/home/fhs/rv/install/robot_tracker/lib/robot_tracker/tracker_node" to ""
+[11.537s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/launch
+[11.537s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/launch/tracker.launch.py
+[11.537s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/config
+[11.537s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/config/tracker.yaml
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/package_run_dependencies/robot_tracker
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/parent_prefix_path/robot_tracker
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/ament_prefix_path.sh
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/ament_prefix_path.dsv
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/path.sh
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/path.dsv
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.bash
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.sh
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.zsh
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.dsv
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/package.dsv
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/packages/robot_tracker
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/cmake/robot_trackerConfig.cmake
+[11.538s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/cmake/robot_trackerConfig-version.cmake
+[11.539s] -- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/package.xml
+[11.541s] Invoked command in '/home/fhs/rv/build/robot_tracker' returned '0': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fhs/rv/build/robot_tracker

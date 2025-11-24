@@ -1,0 +1,17 @@
+[35m[1mConsolidate compiler generated dependencies of target controller_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/controller_node.dir/src/controller_node_impl.cpp.o[0m
+[01m[K/home/fhs/rv/src/robot_controller/src/controller_node_impl.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse ControllerNode::handle_goal(const GoalUUID&, std::shared_ptr<const robot_interfaces::action::Collect_Goal_<std::allocator<void> > >)[m[K’:
+[01m[K/home/fhs/rv/src/robot_controller/src/controller_node_impl.cpp:23:36:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   23 |  [01;35m[Kconst rclcpp_action::GoalUUID &uuid[m[K,
+      |  [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+
+[ 66%] [32m[1mLinking CXX executable controller_node[0m
+[100%] Built target controller_node
+-- Install configuration: ""
+-- Installing: /home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node
+-- Set runtime path of "/home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node" to ""
+[31mCMake Error at cmake_install.cmake:66 (file):
+  file INSTALL cannot find "/home/fhs/rv/src/robot_controller/launch": No
+  such file or directory.
+
+[0m

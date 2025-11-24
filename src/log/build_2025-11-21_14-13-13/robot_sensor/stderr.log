@@ -1,0 +1,5 @@
+[31mCMake Error at CMakeLists.txt:22 (install):
+  install TARGETS given target "robot_sensor" which does not exist.
+
+[0m
+gmake: *** [Makefile:226：cmake_check_build_system] 错误 1

@@ -1,0 +1,10 @@
+robot_tracker:
+  ros__parameters:
+    filter_type: "kalman"
+    process_noise: 0.01
+    measurement_noise: 0.1
+    velocity_threshold: 0.05
+    stationary_time: 5.0
+    publish_frequency: 50.0
+    target_frame: "world"
+    action_timeout: 10.0

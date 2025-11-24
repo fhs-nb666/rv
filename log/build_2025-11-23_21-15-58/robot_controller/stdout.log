@@ -1,0 +1,7 @@
+[35m[1mConsolidate compiler generated dependencies of target controller_node[0m
+[ 33%] [32mBuilding CXX object CMakeFiles/controller_node.dir/src/controller_node_impl.cpp.o[0m
+[ 66%] [32m[1mLinking CXX executable controller_node[0m
+[100%] Built target controller_node
+-- Install configuration: ""
+-- Installing: /home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node
+-- Set runtime path of "/home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node" to ""

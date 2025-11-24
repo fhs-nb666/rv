@@ -1,0 +1,22 @@
+[100%] Built target controller_node
+-- Install configuration: ""
+-- Up-to-date: /home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/launch/launch
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/launch/launch/controller.launch.py
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller//config
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller//config/param.yaml
+-- Installing: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/package_run_dependencies/robot_controller
+-- Installing: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/parent_prefix_path/robot_controller
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/ament_prefix_path.sh
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/ament_prefix_path.dsv
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/path.sh
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/path.dsv
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.bash
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.sh
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.zsh
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.dsv
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/package.dsv
+-- Installing: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/packages/robot_controller
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig.cmake
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig-version.cmake
+-- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/package.xml

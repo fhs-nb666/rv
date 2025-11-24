@@ -1,0 +1,177 @@
+[0.092s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build']
+[0.092s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, verb_parser=<colcon_defaults.argument_parser.defaults.DefaultArgumentsDecorator object at 0x73890e7ebfd0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x73890e7eba30>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x73890e7eba30>>)
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.224s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.224s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/fhs/rv/src'
+[0.224s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.225s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.236s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extensions ['ignore', 'ignore_ament_install']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extension 'ignore'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extension 'ignore_ament_install'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extensions ['colcon_pkg']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extension 'colcon_pkg'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extensions ['colcon_meta']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extension 'colcon_meta'
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extensions ['ros']
+[0.237s] Level 1:colcon.colcon_core.package_identification:_identify(robot_interfaces) by extension 'ros'
+[0.239s] DEBUG:colcon.colcon_core.package_identification:Package 'robot_interfaces' with type 'ros.ament_cmake' and name 'robot_interfaces'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extensions ['ignore', 'ignore_ament_install']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extension 'ignore'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extension 'ignore_ament_install'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extensions ['colcon_pkg']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extension 'colcon_pkg'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extensions ['colcon_meta']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extension 'colcon_meta'
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extensions ['ros']
+[0.239s] Level 1:colcon.colcon_core.package_identification:_identify(robot_sensor) by extension 'ros'
+[0.240s] DEBUG:colcon.colcon_core.package_identification:Package 'robot_sensor' with type 'ros.ament_cmake' and name 'robot_sensor'
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.240s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.260s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.260s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.262s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 288 installed packages in /opt/ros/humble
+[0.270s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_target' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_clean_cache' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_clean_first' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'cmake_force_configure' from command line to 'False'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'ament_cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'catkin_cmake_args' from command line to 'None'
+[0.301s] Level 5:colcon.colcon_core.verb:set package 'robot_interfaces' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.301s] DEBUG:colcon.colcon_core.verb:Building package 'robot_interfaces' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fhs/rv/src/build/robot_interfaces', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fhs/rv/src/install/robot_interfaces', 'merge_install': False, 'path': '/home/fhs/rv/src/robot_interfaces', 'symlink_install': False, 'test_result_base': None}
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'cmake_target' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'cmake_clean_cache' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'cmake_clean_first' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'cmake_force_configure' from command line to 'False'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'ament_cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'catkin_cmake_args' from command line to 'None'
+[0.302s] Level 5:colcon.colcon_core.verb:set package 'robot_sensor' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.302s] DEBUG:colcon.colcon_core.verb:Building package 'robot_sensor' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/fhs/rv/src/build/robot_sensor', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/fhs/rv/src/install/robot_sensor', 'merge_install': False, 'path': '/home/fhs/rv/src/robot_sensor', 'symlink_install': False, 'test_result_base': None}
+[0.302s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.303s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.303s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fhs/rv/src/robot_interfaces' with build type 'ament_cmake'
+[0.303s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fhs/rv/src/robot_interfaces'
+[0.305s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.306s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.306s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.314s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fhs/rv/src/build/robot_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/fhs/rv/src/build/robot_interfaces -- -j20 -l20
+[0.788s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fhs/rv/src/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --build /home/fhs/rv/src/build/robot_interfaces -- -j20 -l20
+[0.800s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fhs/rv/src/build/robot_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/fhs/rv/src/build/robot_interfaces
+[0.883s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_interfaces)
+[0.883s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fhs/rv/src/build/robot_interfaces' returned '0': CMAKE_PREFIX_PATH=/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) /usr/bin/cmake --install /home/fhs/rv/src/build/robot_interfaces
+[0.885s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces' for CMake module files
+[0.886s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces' for CMake config files
+[0.886s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'cmake_prefix_path')
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.ps1'
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.dsv'
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.sh'
+[0.888s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/lib'
+[0.888s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'ld_library_path_lib')
+[0.889s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.ps1'
+[0.889s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.dsv'
+[0.889s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.sh'
+[0.889s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/bin'
+[0.890s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/lib/pkgconfig/robot_interfaces.pc'
+[0.890s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/lib/python3.10/site-packages'
+[0.890s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/bin'
+[0.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.ps1'
+[0.891s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.dsv'
+[0.891s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.sh'
+[0.892s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.bash'
+[0.893s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.zsh'
+[0.894s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fhs/rv/src/install/robot_interfaces/share/colcon-core/packages/robot_interfaces)
+[0.894s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_interfaces)
+[0.895s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces' for CMake module files
+[0.895s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces' for CMake config files
+[0.896s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'cmake_prefix_path')
+[0.896s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.ps1'
+[0.896s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.dsv'
+[0.897s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/cmake_prefix_path.sh'
+[0.897s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/lib'
+[0.897s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_interfaces', 'ld_library_path_lib')
+[0.897s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.ps1'
+[0.898s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.dsv'
+[0.898s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/hook/ld_library_path_lib.sh'
+[0.898s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/bin'
+[0.898s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/lib/pkgconfig/robot_interfaces.pc'
+[0.899s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/lib/python3.10/site-packages'
+[0.899s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_interfaces/bin'
+[0.899s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.ps1'
+[0.900s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.dsv'
+[0.900s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.sh'
+[0.900s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.bash'
+[0.901s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_interfaces/share/robot_interfaces/package.zsh'
+[0.901s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fhs/rv/src/install/robot_interfaces/share/colcon-core/packages/robot_interfaces)
+[0.901s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/fhs/rv/src/robot_sensor' with build type 'ament_cmake'
+[0.902s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/fhs/rv/src/robot_sensor'
+[0.902s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.902s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.914s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/fhs/rv/src/build/robot_sensor': AMENT_PREFIX_PATH=/home/fhs/rv/src/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/src/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/src/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/src/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fhs/rv/src/build/robot_sensor -- -j20 -l20
+[1.558s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/fhs/rv/src/build/robot_sensor' returned '2': AMENT_PREFIX_PATH=/home/fhs/rv/src/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/src/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/src/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/src/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fhs/rv/src/build/robot_sensor -- -j20 -l20
+[1.559s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(robot_sensor)
+[1.559s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_sensor' for CMake module files
+[1.560s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_sensor' for CMake config files
+[1.560s] Level 1:colcon.colcon_core.shell:create_environment_hook('robot_sensor', 'cmake_prefix_path')
+[1.560s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/hook/cmake_prefix_path.ps1'
+[1.561s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/hook/cmake_prefix_path.dsv'
+[1.562s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/hook/cmake_prefix_path.sh'
+[1.563s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_sensor/bin'
+[1.563s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_sensor/lib/pkgconfig/robot_sensor.pc'
+[1.564s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_sensor/lib/python3.10/site-packages'
+[1.564s] Level 1:colcon.colcon_core.environment:checking '/home/fhs/rv/src/install/robot_sensor/bin'
+[1.565s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/package.ps1'
+[1.566s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/package.dsv'
+[1.567s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/package.sh'
+[1.568s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/package.bash'
+[1.568s] INFO:colcon.colcon_core.shell:Creating package script '/home/fhs/rv/src/install/robot_sensor/share/robot_sensor/package.zsh'
+[1.569s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/fhs/rv/src/install/robot_sensor/share/colcon-core/packages/robot_sensor)
+[1.579s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[1.579s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[1.579s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '2'
+[1.579s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[1.589s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[1.589s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[1.589s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[1.608s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[1.608s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fhs/rv/src/install/local_setup.ps1'
+[1.609s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/fhs/rv/src/install/_local_setup_util_ps1.py'
+[1.610s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fhs/rv/src/install/setup.ps1'
+[1.611s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fhs/rv/src/install/local_setup.sh'
+[1.612s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/fhs/rv/src/install/_local_setup_util_sh.py'
+[1.612s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fhs/rv/src/install/setup.sh'
+[1.613s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fhs/rv/src/install/local_setup.bash'
+[1.614s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fhs/rv/src/install/setup.bash'
+[1.614s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/fhs/rv/src/install/local_setup.zsh'
+[1.615s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/fhs/rv/src/install/setup.zsh'

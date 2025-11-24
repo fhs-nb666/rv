@@ -1,0 +1,59 @@
+[0.015s] Invoking command in '/home/fhs/rv/build/robot_controller': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fhs/rv/build/robot_controller -- -j20 -l20
+[0.042s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.207s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[0.240s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[0.243s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[0.250s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[0.260s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.274s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.312s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[0.314s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[0.443s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.489s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[0.596s] -- Found robot_interfaces: 0.0.0 (/home/fhs/rv/install/robot_interfaces/share/robot_interfaces/cmake)
+[0.618s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.735s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[0.735s] -- Configured cppcheck include dirs: /home/fhs/rv/src/robot_controller/include
+[0.735s] -- Configured cppcheck exclude dirs and/or files: 
+[0.735s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.736s] -- Added test 'lint_cmake' to check CMake code style
+[0.736s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.737s] -- Added test 'uncrustify' to check C / C++ code style
+[0.737s] -- Configured uncrustify additional arguments: 
+[0.737s] -- Added test 'xmllint' to check XML markup files
+[0.738s] -- Configuring done
+[0.747s] -- Generating done
+[0.751s] -- Build files have been written to: /home/fhs/rv/build/robot_controller
+[0.780s] [35m[1mConsolidate compiler generated dependencies of target controller_node[0m
+[0.801s] [ 50%] [32mBuilding CXX object CMakeFiles/controller_node.dir/src/controller_node.cpp.o[0m
+[3.074s] [01m[K/home/fhs/rv/src/robot_controller/src/controller_node.cpp:[m[K In member function ‘[01m[Krclcpp_action::GoalResponse ControllerNode::handle_goal(const GoalUUID&, std::shared_ptr<const robot_interfaces::action::Collect_Goal_<std::allocator<void> > >)[m[K’:
+[3.074s] [01m[K/home/fhs/rv/src/robot_controller/src/controller_node.cpp:24:36:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kuuid[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[3.074s]    24 |     [01;35m[Kconst rclcpp_action::GoalUUID &uuid[m[K,
+[3.074s]       |     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~[m[K
+[5.260s] [100%] [32m[1mLinking CXX executable controller_node[0m
+[5.493s] [100%] Built target controller_node
+[5.504s] Invoked command in '/home/fhs/rv/build/robot_controller' returned '0': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --build /home/fhs/rv/build/robot_controller -- -j20 -l20
+[5.506s] Invoking command in '/home/fhs/rv/build/robot_controller': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fhs/rv/build/robot_controller
+[5.518s] -- Install configuration: ""
+[5.518s] -- Installing: /home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node
+[5.521s] -- Set runtime path of "/home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node" to ""
+[5.521s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/launch/launch
+[5.521s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/launch/launch/controller.launch.py
+[5.521s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller//config
+[5.521s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller//config/param.yaml
+[5.522s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/package_run_dependencies/robot_controller
+[5.522s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/parent_prefix_path/robot_controller
+[5.522s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/ament_prefix_path.sh
+[5.522s] -- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/ament_prefix_path.dsv
+[5.522s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/path.sh
+[5.522s] -- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/path.dsv
+[5.522s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.bash
+[5.522s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.sh
+[5.523s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.zsh
+[5.523s] -- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.dsv
+[5.523s] -- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/package.dsv
+[5.523s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/packages/robot_controller
+[5.523s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig.cmake
+[5.524s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig-version.cmake
+[5.524s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/package.xml
+[5.525s] Invoked command in '/home/fhs/rv/build/robot_controller' returned '0': AMENT_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 PYTHONPATH=/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/cmake --install /home/fhs/rv/build/robot_controller

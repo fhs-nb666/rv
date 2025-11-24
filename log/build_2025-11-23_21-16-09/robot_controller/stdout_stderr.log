@@ -1,0 +1,9 @@
+[35m[1mConsolidate compiler generated dependencies of target controller_node[0m
+[100%] Built target controller_node
+-- Install configuration: ""
+[31mCMake Error at cmake_install.cmake:66 (file):
+  file INSTALL cannot find "/home/fhs/rv/src/robot_controller/launch": No
+  such file or directory.
+
+[0m
+-- Up-to-date: /home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node

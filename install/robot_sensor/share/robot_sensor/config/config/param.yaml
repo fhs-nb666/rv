@@ -1,0 +1,10 @@
+robot_sensor:
+  ros__parameters:
+    frequency: 100.0
+    data_file_path: "sensor_data_straight.txt"
+    observation_frame: "base_link"
+    world_frame: "world"
+    base_frame: "base_link"
+    target_frame: "target_link"
+    loop: true
+    
