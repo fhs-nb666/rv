@@ -1,0 +1,4 @@
+[INFO] [launch]: All log files can be found below /home/fhs/.ros/log/2025-11-24-22-17-59-111919-fhs-R15-47500
+[INFO] [launch]: Default logging verbosity is set to INFO
+[WARNING] [launch_ros.actions.node]: Parameter file path is not a file: config/sensor.yaml
+[ERROR] [launch]: Caught exception in launch (see debug for traceback): executable 'sensor_node' not found on the libexec directory '/home/fhs/rv/install/robot_sensor/lib/robot_sensor' 

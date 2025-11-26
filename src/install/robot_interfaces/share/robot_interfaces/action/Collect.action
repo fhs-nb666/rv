@@ -1,8 +1,0 @@
-#Goal
-geometry_msgs/Point target
----
-#Result
-bool success
----
-#feedback
-float64 distance

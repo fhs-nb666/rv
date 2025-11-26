@@ -1,5 +1,0 @@
-[31mCMake Error at CMakeLists.txt:28 (install):
-  install TARGETS given target "robot_sensor_node" which does not exist.
-
-[0m
-gmake: *** [Makefile:226：cmake_check_build_system] 错误 1

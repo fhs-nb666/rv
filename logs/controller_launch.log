@@ -1,0 +1,5 @@
+[INFO] [launch]: All log files can be found below /home/fhs/.ros/log/2025-11-24-21-52-02-950070-fhs-R15-43488
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [controller_node-1]: process started with pid [43489]
+[controller_node-1] [INFO] [1763992349.233637643] [controller_node]: Received Collect Goal: x=0.000000, y=0.000000
+[controller_node-1] [INFO] [1763992349.234692521] [controller_node]: Collect succeeded: micro robot at 0.00,0.00
