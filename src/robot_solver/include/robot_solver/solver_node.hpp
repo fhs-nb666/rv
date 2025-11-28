@@ -4,6 +4,7 @@
 #include <atomic>
 #include "robot_interfaces/msg/control.hpp"
 #include "robot_interfaces/srv/set_mode.hpp"
+#include <random>
 
 class SolverNode : public rclcpp::Node
 {
@@ -33,4 +34,8 @@ private:
     std::atomic<bool> can_shoot_;
     // when true, node should stop processing targets / sending messages
     std::atomic<bool> stopped_;
+    // optional random firing behavior
+    bool random_fire_enabled_;
+    double random_fire_delay_max_;
+    std::mt19937 rng_;
 };

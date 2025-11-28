@@ -14,6 +14,10 @@ SolverNode::SolverNode() : Node("solver_node")
     bool start_can_shoot = declare_parameter<bool>("start_can_shoot", true);
     can_shoot_.store(start_can_shoot);
     stopped_.store(false);
+    random_fire_enabled_ = declare_parameter<bool>("random_fire_enabled", false);
+    random_fire_delay_max_ = declare_parameter<double>("random_fire_delay_max", 5.0);
+    std::random_device rd;
+    rng_.seed(rd());
     RCLCPP_INFO(this->get_logger(), "Parameter start_can_shoot=%s", start_can_shoot ? "true" : "false");
     
 
@@ -115,11 +119,22 @@ void SolverNode::target_callback(const robot_interfaces::msg::Target::SharedPtr 
 
         double hit_x = pred_x;
         double hit_y = pred_y;
-        double sleep_seconds = dt;
-        // spawn a detached thread to wait and then publish hit
-        std::thread([hit_pub = hit_pub_, hit_x, hit_y, sleep_seconds]() {
+        double extra_delay = 0.0;
+        if (random_fire_enabled_) {
+            std::uniform_real_distribution<double> dist(0.0, random_fire_delay_max_);
+            extra_delay = dist(rng_);
+        }
+        double sleep_seconds = dt + extra_delay;
+        // capture pointer to stopped_ so the thread can bail out if node stopped
+        auto stopped_ptr = &stopped_;
+        // spawn a detached thread to wait and then publish hit (unless stopped)
+        std::thread([hit_pub = hit_pub_, hit_x, hit_y, sleep_seconds, stopped_ptr]() {
             if (sleep_seconds > 0.0) {
                 std::this_thread::sleep_for(std::chrono::duration<double>(sleep_seconds));
+            }
+            if (stopped_ptr && stopped_ptr->load()) {
+                // node has been stopped; do not publish
+                return;
             }
             robot_interfaces::msg::Target hit_msg;
             hit_msg.x = hit_x;
