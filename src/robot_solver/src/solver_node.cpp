@@ -13,6 +13,7 @@ SolverNode::SolverNode() : Node("solver_node")
     fire_cooldown_ = declare_parameter<double>("fire_cooldown", 1.0);
     bool start_can_shoot = declare_parameter<bool>("start_can_shoot", true);
     can_shoot_.store(start_can_shoot);
+    stopped_.store(false);
     RCLCPP_INFO(this->get_logger(), "Parameter start_can_shoot=%s", start_can_shoot ? "true" : "false");
     
 
@@ -41,13 +42,18 @@ SolverNode::SolverNode() : Node("solver_node")
 void SolverNode::collect_done_callback(const robot_interfaces::msg::Target::SharedPtr msg)
 {
     (void)msg;
-    // a collect finished — allow shooting again and cancel cooldown timer if active
-    RCLCPP_INFO(this->get_logger(), "Received collect completion; re-enabling firing");
-    can_shoot_ = true;
+    // a collect finished — stop further shooting and mark node stopped
+    RCLCPP_INFO(this->get_logger(), "Received collect completion; stopping solver (no more firing)");
+    can_shoot_.store(false);
+    stopped_.store(true);
 }
 
 void SolverNode::target_callback(const robot_interfaces::msg::Target::SharedPtr msg)
 {
+    if (stopped_.load()) {
+        // Node has been instructed to stop after collect; ignore incoming targets
+        return;
+    }
     // -----------------------------------
     // 1. 预测目标落点（线性匀速假设）
     // -----------------------------------

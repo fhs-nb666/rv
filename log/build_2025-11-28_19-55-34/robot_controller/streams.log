@@ -1,0 +1,28 @@
+[0.019s] Invoking command in '/home/fhs/rv/build/robot_controller': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake --build /home/fhs/rv/build/robot_controller --target install -- -j20 -l20
+[0.077s] [ 50%] [32mBuilding CXX object CMakeFiles/controller_node.dir/src/controller_node.cpp.o[0m
+[5.133s] [100%] [32m[1mLinking CXX executable controller_node[0m
+[5.385s] [100%] Built target controller_node
+[5.406s] [36mInstall the project...[0m
+[5.415s] -- Install configuration: ""
+[5.415s] -- Installing: /home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node
+[5.417s] -- Set runtime path of "/home/fhs/rv/install/robot_controller/lib/robot_controller/controller_node" to ""
+[5.417s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/launch/launch
+[5.417s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/launch/launch/controller.launch.py
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller//config
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller//config/param.yaml
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/package_run_dependencies/robot_controller
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/parent_prefix_path/robot_controller
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/ament_prefix_path.sh
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/ament_prefix_path.dsv
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/path.sh
+[5.418s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/environment/path.dsv
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.bash
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.sh
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.zsh
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/local_setup.dsv
+[5.419s] -- Installing: /home/fhs/rv/install/robot_controller/share/robot_controller/package.dsv
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/ament_index/resource_index/packages/robot_controller
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig.cmake
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/cmake/robot_controllerConfig-version.cmake
+[5.419s] -- Up-to-date: /home/fhs/rv/install/robot_controller/share/robot_controller/package.xml
+[5.422s] Invoked command in '/home/fhs/rv/build/robot_controller' returned '0': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake --build /home/fhs/rv/build/robot_controller --target install -- -j20 -l20

@@ -24,6 +24,8 @@ private:
 
     // publish collected target when collect action finishes successfully
     rclcpp::Publisher<robot_interfaces::msg::Target>::SharedPtr collect_done_pub_;
+    // publish when a collect action starts so other nodes can pause if needed
+    rclcpp::Publisher<robot_interfaces::msg::Target>::SharedPtr collect_started_pub_;
 
     // 回收微型机器人的任务处理
     rclcpp_action::GoalResponse handle_goal(

@@ -2,4 +2,5 @@ robot_solver:
   ros__parameters:
     bullet_speed: 20.0
     hit_mode: "Positive"
-    fire_radius: 3.0
+    fire_radius: 2.0
+    start_can_shoot: true

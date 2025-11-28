@@ -11,6 +11,8 @@ ControllerNode::ControllerNode() : Node("controller_node")
 
     collect_done_pub_ = this->create_publisher<robot_interfaces::msg::Target>(
         "robot_controller/collect_done", 10);
+    collect_started_pub_ = this->create_publisher<robot_interfaces::msg::Target>(
+        "robot_controller/collect_started", 10);
 
     action_srv_cb_group_ = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
 
@@ -47,6 +49,16 @@ void ControllerNode::handle_accepted(
         auto result_msg = std::make_shared<robot_interfaces::action::Collect::Result>();
         double target_x = goal->target.x;
         double target_y = goal->target.y;
+
+        // publish collect-started so sensors can pause
+        robot_interfaces::msg::Target start_msg;
+        start_msg.x = target_x;
+        start_msg.y = target_y;
+        start_msg.vx = 0.0;
+        start_msg.vy = 0.0;
+        start_msg.header.stamp = this->now();
+        start_msg.header.frame_id = "world";
+        collect_started_pub_->publish(start_msg);
 
         double robot_x = 0.0;
         double robot_y = 0.0;

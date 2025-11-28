@@ -31,4 +31,6 @@ private:
     // cooldown gating
     double fire_cooldown_;
     std::atomic<bool> can_shoot_;
+    // when true, node should stop processing targets / sending messages
+    std::atomic<bool> stopped_;
 };
