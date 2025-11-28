@@ -11,7 +11,7 @@ SolverNode::SolverNode() : Node("solver_node")
     last_fire_time_ = rclcpp::Time(0,0,this->get_clock()->get_clock_type());
     fire_radius_ = declare_parameter<double>("fire_radius", 0.25);
     fire_cooldown_ = declare_parameter<double>("fire_cooldown", 1.0);
-    bool start_can_shoot = declare_parameter<bool>("start_can_shoot", true);
+    bool start_can_shoot = declare_parameter<bool>("start_can_shoot", false);
     can_shoot_.store(start_can_shoot);
     stopped_.store(false);
     random_fire_enabled_ = declare_parameter<bool>("random_fire_enabled", false);
@@ -41,6 +41,18 @@ SolverNode::SolverNode() : Node("solver_node")
     collect_done_sub_ = create_subscription<robot_interfaces::msg::Target>(
         "/robot_controller/collect_done", 10,
         std::bind(&SolverNode::collect_done_callback, this, std::placeholders::_1));
+
+    // runtime enable/disable firing via a Bool topic
+    enable_sub_ = create_subscription<std_msgs::msg::Bool>(
+        "/robot_solver/enable_fire", 10,
+        [this](const std_msgs::msg::Bool::SharedPtr msg) {
+            bool v = msg->data;
+            RCLCPP_INFO(this->get_logger(), "/robot_solver/enable_fire => %s", v ? "true" : "false");
+            can_shoot_.store(v);
+            if (!v) {
+                // if disabled, also mark stopped_ false? keep stopped_ separate
+            }
+        });
 }
 
 void SolverNode::collect_done_callback(const robot_interfaces::msg::Target::SharedPtr msg)

@@ -17,4 +17,12 @@ def generate_launch_description():
             name='velocity_marker',
             output='screen',
         )
+        ,
+        Node(
+            package='robot_tracker',
+            executable='viz_markers.py',
+            name='viz_markers',
+            output='screen',
+            parameters=[{'visualize': True}],
+        )
     ])

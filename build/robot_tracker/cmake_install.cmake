@@ -70,7 +70,10 @@ if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)
-  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/robot_tracker" TYPE PROGRAM FILES "/home/fhs/rv/src/robot_tracker/scripts/vel_marker.py")
+  file(INSTALL DESTINATION "${CMAKE_INSTALL_PREFIX}/lib/robot_tracker" TYPE PROGRAM FILES
+    "/home/fhs/rv/src/robot_tracker/scripts/vel_marker.py"
+    "/home/fhs/rv/src/robot_tracker/scripts/viz_markers.py"
+    )
 endif()
 
 if("x${CMAKE_INSTALL_COMPONENT}x" STREQUAL "xUnspecifiedx" OR NOT CMAKE_INSTALL_COMPONENT)

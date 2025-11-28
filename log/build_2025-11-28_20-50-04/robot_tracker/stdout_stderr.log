@@ -1,0 +1,50 @@
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+-- Using RMW implementation 'rmw_fastrtps_cpp' as default
+-- Found robot_interfaces: 0.0.0 (/home/fhs/rv/install/robot_interfaces/share/robot_interfaces/cmake)
+-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'cppcheck' to perform static code analysis on C / C++ code
+-- Configured cppcheck include dirs: /home/fhs/rv/src/robot_tracker/include
+-- Configured cppcheck exclude dirs and/or files: 
+-- Added test 'flake8' to check Python code syntax and style conventions
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+-- Added test 'uncrustify' to check C / C++ code style
+-- Configured uncrustify additional arguments: 
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/fhs/rv/build/robot_tracker
+[35m[1mConsolidate compiler generated dependencies of target tracker_node[0m
+[100%] Built target tracker_node
+-- Install configuration: ""
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/lib/robot_tracker/tracker_node
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/launch
+-- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/launch/tracker.launch.py
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/config
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/config/tracker.yaml
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/lib/robot_tracker/vel_marker.py
+-- Installing: /home/fhs/rv/install/robot_tracker/lib/robot_tracker/viz_markers.py
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/package_run_dependencies/robot_tracker
+-- Installing: /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/parent_prefix_path/robot_tracker
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/ament_prefix_path.sh
+-- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/path.sh
+-- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/path.dsv
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.bash
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.sh
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.zsh
+-- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/local_setup.dsv
+-- Installing: /home/fhs/rv/install/robot_tracker/share/robot_tracker/package.dsv
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/packages/robot_tracker
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/cmake/robot_trackerConfig.cmake
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/cmake/robot_trackerConfig-version.cmake
+-- Up-to-date: /home/fhs/rv/install/robot_tracker/share/robot_tracker/package.xml

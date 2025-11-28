@@ -44,6 +44,7 @@ install(DIRECTORY launch config
 # install python scripts so they can be run via ros2 launch/run
 install(PROGRAMS
   scripts/vel_marker.py
+  scripts/viz_markers.py
   DESTINATION lib/${PROJECT_NAME}
 )
 

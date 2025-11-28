@@ -54,7 +54,7 @@
 			{
 				"command" : 5,
 				"file" : 0,
-				"line" : 62,
+				"line" : 63,
 				"parent" : 0
 			},
 			{
@@ -264,7 +264,8 @@
 			"destination" : "lib/robot_tracker",
 			"paths" : 
 			[
-				"scripts/vel_marker.py"
+				"scripts/vel_marker.py",
+				"scripts/viz_markers.py"
 			],
 			"type" : "file"
 		},

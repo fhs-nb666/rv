@@ -42,4 +42,12 @@ def generate_launch_description():
                 parameters=[os.path.join(controller_share, 'config', 'param.yaml')],
             output='screen'
         ),
+        # bring up local visualization interactive marker (RViz button)
+        Node(
+            package='robot_tracker',
+            executable='viz_markers.py',
+            name='viz_markers',
+            output='screen',
+            parameters=[{'visualize': True}],
+        ),
     ])

@@ -2,6 +2,7 @@
 /home/fhs/rv/install/robot_tracker/share/robot_tracker/launch/tracker.launch.py
 /home/fhs/rv/install/robot_tracker/share/robot_tracker/config/tracker.yaml
 /home/fhs/rv/install/robot_tracker/lib/robot_tracker/vel_marker.py
+/home/fhs/rv/install/robot_tracker/lib/robot_tracker/viz_markers.py
 /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/package_run_dependencies/robot_tracker
 /home/fhs/rv/install/robot_tracker/share/ament_index/resource_index/parent_prefix_path/robot_tracker
 /home/fhs/rv/install/robot_tracker/share/robot_tracker/environment/ament_prefix_path.sh

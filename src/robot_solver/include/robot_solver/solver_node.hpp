@@ -4,6 +4,7 @@
 #include <atomic>
 #include "robot_interfaces/msg/control.hpp"
 #include "robot_interfaces/srv/set_mode.hpp"
+#include "std_msgs/msg/bool.hpp"
 #include <random>
 
 class SolverNode : public rclcpp::Node
@@ -38,4 +39,5 @@ private:
     bool random_fire_enabled_;
     double random_fire_delay_max_;
     std::mt19937 rng_;
+    rclcpp::Subscription<std_msgs::msg::Bool>::SharedPtr enable_sub_;
 };
