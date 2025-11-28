@@ -1,0 +1,76 @@
+[0.015s] Invoking command in '/home/fhs/rv/build/robot_solver': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake /home/fhs/rv/src/robot_solver -DCMAKE_INSTALL_PREFIX=/home/fhs/rv/install/robot_solver
+[0.154s] -- The C compiler identification is GNU 11.4.0
+[0.214s] -- The CXX compiler identification is GNU 11.4.0
+[0.225s] -- Detecting C compiler ABI info
+[0.314s] -- Detecting C compiler ABI info - done
+[0.322s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.322s] -- Detecting C compile features
+[0.323s] -- Detecting C compile features - done
+[0.326s] -- Detecting CXX compiler ABI info
+[0.420s] -- Detecting CXX compiler ABI info - done
+[0.428s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.429s] -- Detecting CXX compile features
+[0.429s] -- Detecting CXX compile features - done
+[0.433s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.891s] -- Found Python3: /home/fhs/anaconda3/bin/python3 (found version "3.12.2") found components: Interpreter 
+[1.014s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[1.069s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[1.075s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[1.086s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[1.101s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[1.122s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[1.180s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[1.184s] -- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[1.299s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[1.331s] -- Found FastRTPS: /opt/ros/humble/include  
+[1.382s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[1.395s] -- Looking for pthread.h
+[1.482s] -- Looking for pthread.h - found
+[1.482s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.573s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.575s] -- Found Threads: TRUE  
+[1.645s] -- Found robot_interfaces: 0.0.0 (/home/fhs/rv/install/robot_interfaces/share/robot_interfaces/cmake)
+[1.714s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[1.813s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[1.946s] -- Added test 'cppcheck' to perform static code analysis on C / C++ code
+[1.947s] -- Configured cppcheck include dirs: /home/fhs/rv/src/robot_solver/include
+[1.947s] -- Configured cppcheck exclude dirs and/or files: 
+[1.947s] -- Added test 'flake8' to check Python code syntax and style conventions
+[1.948s] -- Added test 'lint_cmake' to check CMake code style
+[1.949s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[1.950s] -- Added test 'uncrustify' to check C / C++ code style
+[1.950s] -- Configured uncrustify additional arguments: 
+[1.950s] -- Added test 'xmllint' to check XML markup files
+[1.952s] -- Configuring done
+[1.962s] -- Generating done
+[1.965s] -- Build files have been written to: /home/fhs/rv/build/robot_solver
+[1.976s] Invoked command in '/home/fhs/rv/build/robot_solver' returned '0': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake /home/fhs/rv/src/robot_solver -DCMAKE_INSTALL_PREFIX=/home/fhs/rv/install/robot_solver
+[1.977s] Invoking command in '/home/fhs/rv/build/robot_solver': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake --build /home/fhs/rv/build/robot_solver -- -j20 -l20
+[2.039s] [ 50%] [32mBuilding CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o[0m
+[10.239s] [100%] [32m[1mLinking CXX executable solver_node[0m
+[10.707s] [100%] Built target solver_node
+[10.722s] Invoked command in '/home/fhs/rv/build/robot_solver' returned '0': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake --build /home/fhs/rv/build/robot_solver -- -j20 -l20
+[10.734s] Invoking command in '/home/fhs/rv/build/robot_solver': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake --install /home/fhs/rv/build/robot_solver
+[10.745s] -- Install configuration: ""
+[10.745s] -- Installing: /home/fhs/rv/install/robot_solver/lib/robot_solver/solver_node
+[10.748s] -- Set runtime path of "/home/fhs/rv/install/robot_solver/lib/robot_solver/solver_node" to ""
+[10.748s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//launch
+[10.748s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//launch/solver.launch.py
+[10.748s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//config
+[10.748s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//config/param.yaml
+[10.748s] -- Installing: /home/fhs/rv/install/robot_solver/share/ament_index/resource_index/package_run_dependencies/robot_solver
+[10.748s] -- Installing: /home/fhs/rv/install/robot_solver/share/ament_index/resource_index/parent_prefix_path/robot_solver
+[10.748s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/ament_prefix_path.sh
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/ament_prefix_path.dsv
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/path.sh
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/path.dsv
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.bash
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.sh
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.zsh
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.dsv
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/package.dsv
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/ament_index/resource_index/packages/robot_solver
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/cmake/robot_solverConfig.cmake
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/cmake/robot_solverConfig-version.cmake
+[10.749s] -- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/package.xml
+[10.751s] Invoked command in '/home/fhs/rv/build/robot_solver' returned '0': CMAKE_PREFIX_PATH=/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble CONDA_PROMPT_MODIFIER=(base) LD_LIBRARY_PATH=/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64 /usr/bin/cmake --install /home/fhs/rv/build/robot_solver

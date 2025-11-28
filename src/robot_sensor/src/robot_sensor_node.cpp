@@ -2,6 +2,7 @@
 #include "robot_interfaces/msg/robot_state.hpp"
 #include "geometry_msgs/msg/transform_stamped.hpp"
 #include "tf2_ros/transform_broadcaster.h"
+#include "ament_index_cpp/get_package_share_directory.hpp"
 #include <fstream>
 #include <vector>
 #include <sstream>
@@ -27,9 +28,29 @@ public:
         target_frame_ = get_parameter("target_frame").as_string();
         loop_ = get_parameter("loop").as_bool();
 
+        // Try to read provided path. If it's a relative path, also try package's data dir.
         if (!read_data(file_)) {
-            RCLCPP_ERROR(get_logger(), "数据文件读取失败：%s", file_.c_str());
-            return;
+            // If file_ is not absolute, try package share data directory
+            if (!file_.empty() && file_[0] != '/') {
+                try {
+                    std::string share = ament_index_cpp::get_package_share_directory("robot_sensor");
+                    std::string candidate = share + "/data/" + file_;
+                    RCLCPP_INFO(get_logger(), "尝试从 package share 打开数据文件：%s", candidate.c_str());
+                    if (read_data(candidate)) {
+                        file_ = candidate;
+                    } else {
+                        RCLCPP_ERROR(get_logger(), "数据文件读取失败：%s", file_.c_str());
+                        return;
+                    }
+                } catch (const std::exception & e) {
+                    RCLCPP_ERROR(get_logger(), "无法定位 package share 目录: %s", e.what());
+                    RCLCPP_ERROR(get_logger(), "数据文件读取失败：%s", file_.c_str());
+                    return;
+                }
+            } else {
+                RCLCPP_ERROR(get_logger(), "数据文件读取失败：%s", file_.c_str());
+                return;
+            }
         }
         RCLCPP_INFO(get_logger(), "成功读取 %zu 条数据", data_.size());
 

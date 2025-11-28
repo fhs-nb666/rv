@@ -9,6 +9,9 @@ ControllerNode::ControllerNode() : Node("controller_node")
 
     tf_broadcaster_ = std::make_shared<tf2_ros::TransformBroadcaster>(this);
 
+    collect_done_pub_ = this->create_publisher<robot_interfaces::msg::Target>(
+        "robot_controller/collect_done", 10);
+
     action_srv_cb_group_ = this->create_callback_group(rclcpp::CallbackGroupType::MutuallyExclusive);
 
     using namespace std::placeholders;
@@ -92,6 +95,16 @@ void ControllerNode::handle_accepted(
         }
         result_msg->success = collected;
         if (collected) {
+            // publish collected target so solver can re-enable firing
+            robot_interfaces::msg::Target done_msg;
+            done_msg.x = target_x;
+            done_msg.y = target_y;
+            done_msg.vx = 0.0;
+            done_msg.vy = 0.0;
+            done_msg.header.stamp = this->now();
+            done_msg.header.frame_id = "world";
+            collect_done_pub_->publish(done_msg);
+
             goal_handle->succeed(result_msg);
             RCLCPP_INFO(this->get_logger(), "Collect succeeded: micro robot at %.2f,%.2f", robot_x, robot_y);
         } else {

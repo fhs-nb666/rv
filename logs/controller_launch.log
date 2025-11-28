@@ -3,3 +3,9 @@
 [INFO] [controller_node-1]: process started with pid [43489]
 [controller_node-1] [INFO] [1763992349.233637643] [controller_node]: Received Collect Goal: x=0.000000, y=0.000000
 [controller_node-1] [INFO] [1763992349.234692521] [controller_node]: Collect succeeded: micro robot at 0.00,0.00
+[controller_node-1] [INFO] [1763994657.128779155] [controller_node]: Received Collect Goal: x=0.000000, y=0.000000
+[controller_node-1] [INFO] [1763994657.129419416] [controller_node]: Collect succeeded: micro robot at 0.00,0.00
+[controller_node-1] [INFO] [1763995002.179431360] [controller_node]: Received Collect Goal: x=0.000000, y=0.000000
+[controller_node-1] [INFO] [1763995002.180172466] [controller_node]: Collect succeeded: micro robot at 0.00,0.00
+[controller_node-1] [INFO] [1763995018.896160153] [controller_node]: Received Collect Goal: x=0.000000, y=0.000000
+[controller_node-1] [INFO] [1763995018.896708084] [controller_node]: Collect succeeded: micro robot at 0.00,0.00

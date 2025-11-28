@@ -1,0 +1,7 @@
+[35m[1mConsolidate compiler generated dependencies of target solver_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o[0m
+[100%] [32m[1mLinking CXX executable solver_node[0m
+gmake[2]: *** 正在删除文件“solver_node”
+gmake[2]: *** [CMakeFiles/solver_node.dir/build.make:205: solver_node] 中断
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/solver_node.dir/all] 中断
+gmake: *** [Makefile:146: all] 中断

@@ -7,6 +7,14 @@ SolverNode::SolverNode() : Node("solver_node")
 {
     bullet_speed_ = declare_parameter<double>("bullet_speed", 20.0);
     hit_mode_ = declare_parameter<std::string>("hit_mode", "Positive"); // or "Passive"
+    min_fire_interval_ = declare_parameter<double>("min_fire_interval", 0.5);
+    last_fire_time_ = rclcpp::Time(0,0,this->get_clock()->get_clock_type());
+    fire_radius_ = declare_parameter<double>("fire_radius", 0.25);
+    fire_cooldown_ = declare_parameter<double>("fire_cooldown", 1.0);
+    bool start_can_shoot = declare_parameter<bool>("start_can_shoot", true);
+    can_shoot_.store(start_can_shoot);
+    RCLCPP_INFO(this->get_logger(), "Parameter start_can_shoot=%s", start_can_shoot ? "true" : "false");
+    
 
     target_sub_ = create_subscription<robot_interfaces::msg::Target>(
         "/robot_tracker/target", 10,
@@ -15,10 +23,27 @@ SolverNode::SolverNode() : Node("solver_node")
     control_pub_ = create_publisher<robot_interfaces::msg::Control>(
         "/robot_solver/control", 10);
 
+    // publisher to announce predicted hit points after firing (simulated bullet)
+    hit_pub_ = create_publisher<robot_interfaces::msg::Target>(
+        "/robot_solver/hit", 10);
+
     mode_srv_ = create_service<robot_interfaces::srv::SetMode>(
         "/robot_solver/set_mode",
         std::bind(&SolverNode::set_mode_callback, this,
                   std::placeholders::_1, std::placeholders::_2));
+
+    // subscribe to controller's collect-done notification so solver can re-enable shooting
+    collect_done_sub_ = create_subscription<robot_interfaces::msg::Target>(
+        "/robot_controller/collect_done", 10,
+        std::bind(&SolverNode::collect_done_callback, this, std::placeholders::_1));
+}
+
+void SolverNode::collect_done_callback(const robot_interfaces::msg::Target::SharedPtr msg)
+{
+    (void)msg;
+    // a collect finished — allow shooting again and cancel cooldown timer if active
+    RCLCPP_INFO(this->get_logger(), "Received collect completion; re-enabling firing");
+    can_shoot_ = true;
 }
 
 void SolverNode::target_callback(const robot_interfaces::msg::Target::SharedPtr msg)
@@ -39,22 +64,30 @@ void SolverNode::target_callback(const robot_interfaces::msg::Target::SharedPtr 
 
     double angle = std::atan2(pred_y, pred_x) * 180.0 / M_PI; // 角度制
 
+    // Debug: log prediction and decision variables
+    RCLCPP_DEBUG(this->get_logger(), "Predicted impact (x=%.4f, y=%.4f), pred_dist=%.4f, angle=%.2f", pred_x, pred_y, pred_dist, angle);
+
     // -----------------------------------
     // 2. 判断 passive/positive 模式
     // -----------------------------------
-    bool can_shoot = true;
+    // Check mode constraints (Passive/Positive)
+    bool mode_allowed = true;
     if (hit_mode_ == "Passive") {
-        // Passive：仅允许±10°范围
         double first_angle = std::atan2(msg->y, msg->x) * 180.0 / M_PI;
         if (std::abs(angle - first_angle) > 10.0) {
-            can_shoot = false;
+            mode_allowed = false;
         }
     }
 
     // -----------------------------------
-    // 3. 命中判定（半径 0.25m内）
+    // 3. 命中判定（使用参数 fire_radius_ + cooldown gating）
     // -----------------------------------
-    bool should_fire = can_shoot && (pred_dist <= 0.25);
+    bool should_fire = mode_allowed && can_shoot_.load() && (pred_dist <= fire_radius_);
+    RCLCPP_INFO(this->get_logger(), "mode_allowed=%s can_shoot=%s pred_dist=%.4f should_fire=%s",
+                mode_allowed ? "true" : "false",
+                can_shoot_.load() ? "true" : "false",
+                pred_dist,
+                should_fire ? "true" : "false");
 
     // -----------------------------------
     // 4. 发布 control 消息
@@ -66,6 +99,35 @@ void SolverNode::target_callback(const robot_interfaces::msg::Target::SharedPtr 
     control_msg.fire = should_fire;
 
     control_pub_->publish(control_msg);
+
+    // If firing is decided, simulate bullet flight and publish predicted hit after dt
+    rclcpp::Time now = this->now();
+    if (should_fire && (last_fire_time_.nanoseconds() == 0 || (now - last_fire_time_).seconds() >= min_fire_interval_)) {
+        // Gate firing: once fired, disable further firing until collect completion is received
+        last_fire_time_ = now;
+        can_shoot_.store(false);
+
+        double hit_x = pred_x;
+        double hit_y = pred_y;
+        double sleep_seconds = dt;
+        // spawn a detached thread to wait and then publish hit
+        std::thread([hit_pub = hit_pub_, hit_x, hit_y, sleep_seconds]() {
+            if (sleep_seconds > 0.0) {
+                std::this_thread::sleep_for(std::chrono::duration<double>(sleep_seconds));
+            }
+            robot_interfaces::msg::Target hit_msg;
+            hit_msg.x = hit_x;
+            hit_msg.y = hit_y;
+            hit_msg.vx = 0.0;
+            hit_msg.vy = 0.0;
+            // avoid calling node->now() from detached thread; leave stamp zero or set externally
+            hit_msg.header.stamp = rclcpp::Time(0);
+            hit_msg.header.frame_id = "world";
+            if (hit_pub) {
+                hit_pub->publish(hit_msg);
+            }
+        }).detach();
+    }
 }
 
 // 服务处理：动态切换模式

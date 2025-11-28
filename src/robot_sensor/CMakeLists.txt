@@ -18,12 +18,15 @@ find_package(std_msgs REQUIRED)
 find_package(geometry_msgs REQUIRED)
 find_package(tf2_ros REQUIRED)
 find_package(robot_interfaces REQUIRED)
+find_package(ament_index_cpp REQUIRED)
 
 
 add_executable(robot_sensor_node src/robot_sensor_node.cpp)
 
 ament_target_dependencies(robot_sensor_node rclcpp 
 std_msgs geometry_msgs tf2_ros robot_interfaces)
+
+ament_target_dependencies(robot_sensor_node ament_index_cpp)
 
 install(TARGETS robot_sensor_node
   DESTINATION lib/${PROJECT_NAME})

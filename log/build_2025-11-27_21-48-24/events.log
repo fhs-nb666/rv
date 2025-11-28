@@ -1,0 +1,196 @@
+[0.000000] (-) TimerEvent: {}
+[0.000684] (-) JobUnselected: {'identifier': 'robot_bringup'}
+[0.000740] (-) JobUnselected: {'identifier': 'robot_controller'}
+[0.000886] (-) JobUnselected: {'identifier': 'robot_interfaces'}
+[0.001017] (-) JobUnselected: {'identifier': 'robot_sensor'}
+[0.001053] (-) JobUnselected: {'identifier': 'robot_tracker'}
+[0.001092] (robot_solver) JobQueued: {'identifier': 'robot_solver', 'dependencies': OrderedDict([('robot_interfaces', '/home/fhs/rv/install/robot_interfaces')])}
+[0.001137] (robot_solver) JobStarted: {'identifier': 'robot_solver'}
+[0.011534] (robot_solver) JobProgress: {'identifier': 'robot_solver', 'progress': 'cmake'}
+[0.012391] (robot_solver) Command: {'cmd': ['/usr/bin/cmake', '/home/fhs/rv/src/robot_solver', '-DCMAKE_INSTALL_PREFIX=/home/fhs/rv/install/robot_solver'], 'cwd': '/home/fhs/rv/build/robot_solver', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'fhs'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64'), ('TBB_DIR', '/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib/cmake/TBB'), ('HOME', '/home/fhs'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/fhs/rv'), ('TERM_PROGRAM_VERSION', '1.106.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('INTEL_OPENVINO_DIR', '/opt/intel/openvino_2024.6.0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2025'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2270'), ('BUNDLED_DEBUGPY_PATH', '/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5637'), ('COLCON_PREFIX_PATH', '/home/fhs/rv/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'fhs'), ('JOURNAL_STREAM', '8:25647'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/intel/openvino_2024.6.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2024.6.0/runtime/lib/intel64/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fhs'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda-12.6/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts:/usr/local/cuda-12.6/bin:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda-12.6/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/fhs-R15:@/tmp/.ICE-unix/2248,unix/fhs-R15:/tmp/.ICE-unix/2248'), ('INVOCATION_ID', 'dca326c8c0c54134a6ba4d1daf59dacf'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/.noConfigDebugAdapterEndpoints/endpoint-70b2180fdd17db2b.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/fhs/.config/Code/User/workspaceStorage/dc1a8e3aa723148881cfedafcc58ad4b/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e8d6a45792.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('ROSDISTRO_INDEX_URL', 'https://mirrors.tuna.tsinghua.edu.cn/rosdistro/index-v4.yaml'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/fhs/anaconda3/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_bringup:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fhs/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fhs/rv/build/robot_solver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/fhs/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:/home/fhs/rv/install/robot_bringup/lib/python3.10/site-packages:/opt/intel/openvino_2024.6.0/python:/opt/intel/openvino_2024.6.0/python/python3:/opt/intel/openvino_2024.6.0/python:/opt/intel/openvino_2024.6.0/python/python3:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/fhs/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('COLCON', '1'), ('OpenVINO_DIR', '/opt/intel/openvino_2024.6.0/runtime/cmake'), ('CMAKE_PREFIX_PATH', '/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[0.099735] (-) TimerEvent: {}
+[0.155246] (robot_solver) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.199854] (-) TimerEvent: {}
+[0.215145] (robot_solver) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[0.226229] (robot_solver) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299949] (-) TimerEvent: {}
+[0.314611] (robot_solver) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.322517] (robot_solver) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.323187] (robot_solver) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.323882] (robot_solver) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.327496] (robot_solver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.400119] (-) TimerEvent: {}
+[0.420857] (robot_solver) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.429351] (robot_solver) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.429637] (robot_solver) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.430042] (robot_solver) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.434394] (robot_solver) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.500240] (-) TimerEvent: {}
+[0.600661] (-) TimerEvent: {}
+[0.700938] (-) TimerEvent: {}
+[0.801283] (-) TimerEvent: {}
+[0.891872] (robot_solver) StdoutLine: {'line': b'-- Found Python3: /home/fhs/anaconda3/bin/python3 (found version "3.12.2") found components: Interpreter \n'}
+[0.901380] (-) TimerEvent: {}
+[1.001638] (-) TimerEvent: {}
+[1.015110] (robot_solver) StdoutLine: {'line': b'-- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[1.069933] (robot_solver) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[1.076284] (robot_solver) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[1.086742] (robot_solver) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[1.101710] (-) TimerEvent: {}
+[1.102481] (robot_solver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.122983] (robot_solver) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.181469] (robot_solver) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[1.185093] (robot_solver) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.9 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[1.201794] (-) TimerEvent: {}
+[1.299808] (robot_solver) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[1.301888] (-) TimerEvent: {}
+[1.332490] (robot_solver) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[1.382902] (robot_solver) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.396309] (robot_solver) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[1.401980] (-) TimerEvent: {}
+[1.483021] (robot_solver) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[1.483399] (robot_solver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[1.502117] (-) TimerEvent: {}
+[1.574140] (robot_solver) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[1.575645] (robot_solver) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[1.602249] (-) TimerEvent: {}
+[1.645614] (robot_solver) StdoutLine: {'line': b'-- Found robot_interfaces: 0.0.0 (/home/fhs/rv/install/robot_interfaces/share/robot_interfaces/cmake)\n'}
+[1.702429] (-) TimerEvent: {}
+[1.715058] (robot_solver) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[1.802551] (-) TimerEvent: {}
+[1.813629] (robot_solver) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)\n'}
+[1.902727] (-) TimerEvent: {}
+[1.947475] (robot_solver) StdoutLine: {'line': b"-- Added test 'cppcheck' to perform static code analysis on C / C++ code\n"}
+[1.947667] (robot_solver) StdoutLine: {'line': b'-- Configured cppcheck include dirs: /home/fhs/rv/src/robot_solver/include\n'}
+[1.947722] (robot_solver) StdoutLine: {'line': b'-- Configured cppcheck exclude dirs and/or files: \n'}
+[1.948323] (robot_solver) StdoutLine: {'line': b"-- Added test 'flake8' to check Python code syntax and style conventions\n"}
+[1.949077] (robot_solver) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.949747] (robot_solver) StdoutLine: {'line': b"-- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257\n"}
+[1.950681] (robot_solver) StdoutLine: {'line': b"-- Added test 'uncrustify' to check C / C++ code style\n"}
+[1.950797] (robot_solver) StdoutLine: {'line': b'-- Configured uncrustify additional arguments: \n'}
+[1.951337] (robot_solver) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.952732] (robot_solver) StdoutLine: {'line': b'-- Configuring done\n'}
+[1.962827] (robot_solver) StdoutLine: {'line': b'-- Generating done\n'}
+[1.966560] (robot_solver) StdoutLine: {'line': b'-- Build files have been written to: /home/fhs/rv/build/robot_solver\n'}
+[1.976513] (robot_solver) CommandEnded: {'returncode': 0}
+[1.977673] (robot_solver) JobProgress: {'identifier': 'robot_solver', 'progress': 'build'}
+[1.977701] (robot_solver) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/fhs/rv/build/robot_solver', '--', '-j20', '-l20'], 'cwd': '/home/fhs/rv/build/robot_solver', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'fhs'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64'), ('TBB_DIR', '/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib/cmake/TBB'), ('HOME', '/home/fhs'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/fhs/rv'), ('TERM_PROGRAM_VERSION', '1.106.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('INTEL_OPENVINO_DIR', '/opt/intel/openvino_2024.6.0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2025'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2270'), ('BUNDLED_DEBUGPY_PATH', '/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5637'), ('COLCON_PREFIX_PATH', '/home/fhs/rv/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'fhs'), ('JOURNAL_STREAM', '8:25647'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/intel/openvino_2024.6.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2024.6.0/runtime/lib/intel64/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fhs'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda-12.6/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts:/usr/local/cuda-12.6/bin:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda-12.6/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/fhs-R15:@/tmp/.ICE-unix/2248,unix/fhs-R15:/tmp/.ICE-unix/2248'), ('INVOCATION_ID', 'dca326c8c0c54134a6ba4d1daf59dacf'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/.noConfigDebugAdapterEndpoints/endpoint-70b2180fdd17db2b.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/fhs/.config/Code/User/workspaceStorage/dc1a8e3aa723148881cfedafcc58ad4b/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e8d6a45792.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('ROSDISTRO_INDEX_URL', 'https://mirrors.tuna.tsinghua.edu.cn/rosdistro/index-v4.yaml'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/fhs/anaconda3/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_bringup:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fhs/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fhs/rv/build/robot_solver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/fhs/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:/home/fhs/rv/install/robot_bringup/lib/python3.10/site-packages:/opt/intel/openvino_2024.6.0/python:/opt/intel/openvino_2024.6.0/python/python3:/opt/intel/openvino_2024.6.0/python:/opt/intel/openvino_2024.6.0/python/python3:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/fhs/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('COLCON', '1'), ('OpenVINO_DIR', '/opt/intel/openvino_2024.6.0/runtime/cmake'), ('CMAKE_PREFIX_PATH', '/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[2.002828] (-) TimerEvent: {}
+[2.039484] (robot_solver) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o\x1b[0m\n'}
+[2.102932] (-) TimerEvent: {}
+[2.203228] (-) TimerEvent: {}
+[2.303597] (-) TimerEvent: {}
+[2.403871] (-) TimerEvent: {}
+[2.504178] (-) TimerEvent: {}
+[2.604467] (-) TimerEvent: {}
+[2.704890] (-) TimerEvent: {}
+[2.805200] (-) TimerEvent: {}
+[2.905559] (-) TimerEvent: {}
+[3.005850] (-) TimerEvent: {}
+[3.106149] (-) TimerEvent: {}
+[3.206506] (-) TimerEvent: {}
+[3.306810] (-) TimerEvent: {}
+[3.407103] (-) TimerEvent: {}
+[3.507395] (-) TimerEvent: {}
+[3.607640] (-) TimerEvent: {}
+[3.707905] (-) TimerEvent: {}
+[3.808229] (-) TimerEvent: {}
+[3.908694] (-) TimerEvent: {}
+[4.009060] (-) TimerEvent: {}
+[4.109508] (-) TimerEvent: {}
+[4.209888] (-) TimerEvent: {}
+[4.310235] (-) TimerEvent: {}
+[4.410628] (-) TimerEvent: {}
+[4.511003] (-) TimerEvent: {}
+[4.611323] (-) TimerEvent: {}
+[4.711687] (-) TimerEvent: {}
+[4.811972] (-) TimerEvent: {}
+[4.912250] (-) TimerEvent: {}
+[5.012612] (-) TimerEvent: {}
+[5.112882] (-) TimerEvent: {}
+[5.213241] (-) TimerEvent: {}
+[5.313733] (-) TimerEvent: {}
+[5.414175] (-) TimerEvent: {}
+[5.514589] (-) TimerEvent: {}
+[5.614958] (-) TimerEvent: {}
+[5.715391] (-) TimerEvent: {}
+[5.815832] (-) TimerEvent: {}
+[5.916291] (-) TimerEvent: {}
+[6.016724] (-) TimerEvent: {}
+[6.117085] (-) TimerEvent: {}
+[6.217570] (-) TimerEvent: {}
+[6.317964] (-) TimerEvent: {}
+[6.418441] (-) TimerEvent: {}
+[6.518834] (-) TimerEvent: {}
+[6.619277] (-) TimerEvent: {}
+[6.719672] (-) TimerEvent: {}
+[6.820039] (-) TimerEvent: {}
+[6.920407] (-) TimerEvent: {}
+[7.020775] (-) TimerEvent: {}
+[7.121156] (-) TimerEvent: {}
+[7.221639] (-) TimerEvent: {}
+[7.321995] (-) TimerEvent: {}
+[7.422296] (-) TimerEvent: {}
+[7.522653] (-) TimerEvent: {}
+[7.622941] (-) TimerEvent: {}
+[7.723227] (-) TimerEvent: {}
+[7.823621] (-) TimerEvent: {}
+[7.923892] (-) TimerEvent: {}
+[8.024184] (-) TimerEvent: {}
+[8.124532] (-) TimerEvent: {}
+[8.224827] (-) TimerEvent: {}
+[8.325094] (-) TimerEvent: {}
+[8.425380] (-) TimerEvent: {}
+[8.525736] (-) TimerEvent: {}
+[8.626027] (-) TimerEvent: {}
+[8.726318] (-) TimerEvent: {}
+[8.826672] (-) TimerEvent: {}
+[8.926989] (-) TimerEvent: {}
+[9.027336] (-) TimerEvent: {}
+[9.127694] (-) TimerEvent: {}
+[9.227963] (-) TimerEvent: {}
+[9.328334] (-) TimerEvent: {}
+[9.428687] (-) TimerEvent: {}
+[9.528957] (-) TimerEvent: {}
+[9.629247] (-) TimerEvent: {}
+[9.729514] (-) TimerEvent: {}
+[9.829801] (-) TimerEvent: {}
+[9.930081] (-) TimerEvent: {}
+[10.030444] (-) TimerEvent: {}
+[10.130752] (-) TimerEvent: {}
+[10.231049] (-) TimerEvent: {}
+[10.239817] (robot_solver) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable solver_node\x1b[0m\n'}
+[10.331175] (-) TimerEvent: {}
+[10.431464] (-) TimerEvent: {}
+[10.531782] (-) TimerEvent: {}
+[10.632059] (-) TimerEvent: {}
+[10.708245] (robot_solver) StdoutLine: {'line': b'[100%] Built target solver_node\n'}
+[10.722871] (robot_solver) CommandEnded: {'returncode': 0}
+[10.724348] (robot_solver) JobProgress: {'identifier': 'robot_solver', 'progress': 'install'}
+[10.732263] (-) TimerEvent: {}
+[10.734415] (robot_solver) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/fhs/rv/build/robot_solver'], 'cwd': '/home/fhs/rv/build/robot_solver', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('PYTHON_BASIC_REPL', '1'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('CONDA_PROMPT_MODIFIER', '(base)'), ('LANGUAGE', 'zh_CN:zh'), ('USER', 'fhs'), ('XDG_SESSION_TYPE', 'x11'), ('GIT_ASKPASS', '/usr/share/code/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/home/fhs/rv/install/robot_interfaces/lib:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64:/usr/local/cuda-12.6/lib64:/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib:/opt/intel/openvino_2024.6.0/runtime/lib/intel64:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/local/cuda-12.6/lib64'), ('TBB_DIR', '/opt/intel/openvino_2024.6.0/runtime/3rdparty/tbb/lib/cmake/TBB'), ('HOME', '/home/fhs'), ('CHROME_DESKTOP', 'code.desktop'), ('CONDA_SHLVL', '1'), ('OLDPWD', '/home/fhs/rv'), ('TERM_PROGRAM_VERSION', '1.106.1'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/code.desktop'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('INTEL_OPENVINO_DIR', '/opt/intel/openvino_2024.6.0'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/code/resources/app/extensions/git/dist/askpass-main.js'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/code/code'), ('MANAGERPID', '2025'), ('PYDEVD_DISABLE_FILE_VALIDATION', '1'), ('SYSTEMD_EXEC_PID', '2270'), ('BUNDLED_DEBUGPY_PATH', '/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/libs/debugpy'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('_CE_M', ''), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '5637'), ('COLCON_PREFIX_PATH', '/home/fhs/rv/install'), ('ROS_DISTRO', 'humble'), ('GTK_IM_MODULE', 'ibus'), ('LOGNAME', 'fhs'), ('JOURNAL_STREAM', '8:25647'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('PKG_CONFIG_PATH', '/opt/intel/openvino_2024.6.0/runtime/lib/intel64/pkgconfig:/opt/intel/openvino_2024.6.0/runtime/lib/intel64/pkgconfig'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'fhs'), ('TERM', 'xterm-256color'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('_CE_CONDA', ''), ('ROS_LOCALHOST_ONLY', '0'), ('WINDOWPATH', '2'), ('PATH', '/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda-12.6/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts:/usr/local/cuda-12.6/bin:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/debugCommand:/home/fhs/.config/Code/User/globalStorage/github.copilot-chat/copilotCli:/opt/ros/humble/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/usr/local/cuda-12.6/bin:/home/fhs/anaconda3/bin:/home/fhs/anaconda3/condabin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin:/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/bundled/scripts/noConfigScripts'), ('SESSION_MANAGER', 'local/fhs-R15:@/tmp/.ICE-unix/2248,unix/fhs-R15:/tmp/.ICE-unix/2248'), ('INVOCATION_ID', 'dca326c8c0c54134a6ba4d1daf59dacf'), ('XDG_MENU_PREFIX', 'gnome-'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':1'), ('VSCODE_DEBUGPY_ADAPTER_ENDPOINTS', '/home/fhs/.vscode/extensions/ms-python.debugpy-2025.16.0/.noConfigDebugAdapterEndpoints/endpoint-70b2180fdd17db2b.txt'), ('LANG', 'zh_CN.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('PYTHONSTARTUP', '/home/fhs/.config/Code/User/workspaceStorage/dc1a8e3aa723148881cfedafcc58ad4b/ms-python.python/pythonrc.py'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/gdm/Xauthority'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-e8d6a45792.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('ROSDISTRO_INDEX_URL', 'https://mirrors.tuna.tsinghua.edu.cn/rosdistro/index-v4.yaml'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('GSETTINGS_SCHEMA_DIR', '/home/fhs/anaconda3/share/glib-2.0/schemas'), ('AMENT_PREFIX_PATH', '/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_bringup:/opt/ros/humble'), ('CONDA_PYTHON_EXE', '/home/fhs/anaconda3/bin/python'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('CONDA_DEFAULT_ENV', 'base'), ('GPG_AGENT_INFO', '/run/user/1000/gnupg/S.gpg-agent:0:1'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('GIT_PAGER', 'cat'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/fhs/rv/build/robot_solver'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('CONDA_EXE', '/home/fhs/anaconda3/bin/conda'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/home/fhs/rv/install/robot_interfaces/lib/python3.12/site-packages:/home/fhs/rv/install/robot_bringup/lib/python3.10/site-packages:/opt/intel/openvino_2024.6.0/python:/opt/intel/openvino_2024.6.0/python/python3:/opt/intel/openvino_2024.6.0/python:/opt/intel/openvino_2024.6.0/python/python3:/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('CONDA_PREFIX', '/home/fhs/anaconda3'), ('GSETTINGS_SCHEMA_DIR_CONDA_BACKUP', ''), ('COLCON', '1'), ('OpenVINO_DIR', '/opt/intel/openvino_2024.6.0/runtime/cmake'), ('CMAKE_PREFIX_PATH', '/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_bringup:/opt/ros/humble')]), 'shell': False}
+[10.745744] (robot_solver) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[10.745936] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/lib/robot_solver/solver_node\n'}
+[10.748949] (robot_solver) StdoutLine: {'line': b'-- Set runtime path of "/home/fhs/rv/install/robot_solver/lib/robot_solver/solver_node" to ""\n'}
+[10.749079] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//launch\n'}
+[10.749135] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//launch/solver.launch.py\n'}
+[10.749330] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//config\n'}
+[10.749401] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver//config/param.yaml\n'}
+[10.749449] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/ament_index/resource_index/package_run_dependencies/robot_solver\n'}
+[10.749498] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/ament_index/resource_index/parent_prefix_path/robot_solver\n'}
+[10.749542] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/ament_prefix_path.sh\n'}
+[10.749603] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/ament_prefix_path.dsv\n'}
+[10.749698] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/path.sh\n'}
+[10.749749] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/environment/path.dsv\n'}
+[10.749793] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.bash\n'}
+[10.749858] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.sh\n'}
+[10.749902] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.zsh\n'}
+[10.749944] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/local_setup.dsv\n'}
+[10.749987] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/package.dsv\n'}
+[10.750057] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/ament_index/resource_index/packages/robot_solver\n'}
+[10.750101] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/cmake/robot_solverConfig.cmake\n'}
+[10.750144] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/cmake/robot_solverConfig-version.cmake\n'}
+[10.750205] (robot_solver) StdoutLine: {'line': b'-- Installing: /home/fhs/rv/install/robot_solver/share/robot_solver/package.xml\n'}
+[10.752358] (robot_solver) CommandEnded: {'returncode': 0}
+[10.768904] (robot_solver) JobEnded: {'identifier': 'robot_solver', 'rc': 0}
+[10.769606] (-) EventReactorShutdown: {}

@@ -1,1 +1,1 @@
-/home/fhs/rv/install/robot_interfaces:/opt/ros/humble
+/home/fhs/rv/install/robot_tracker:/home/fhs/rv/install/robot_solver:/home/fhs/rv/install/robot_sensor:/home/fhs/rv/install/robot_controller:/home/fhs/rv/install/robot_interfaces:/home/fhs/rv/install/robot_bringup:/opt/ros/humble

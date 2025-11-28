@@ -1,0 +1,14 @@
+[35m[1mConsolidate compiler generated dependencies of target solver_node[0m
+[ 50%] [32mBuilding CXX object CMakeFiles/solver_node.dir/src/solver_node.cpp.o[0m
+[01m[K/home/fhs/rv/src/robot_solver/src/solver_node.cpp:[m[K In constructor ‘[01m[KSolverNode::SolverNode()[m[K’:
+[01m[K/home/fhs/rv/src/robot_solver/src/solver_node.cpp:15:5:[m[K [01;31m[Kerror: [m[K‘[01m[Kcooldown_timer_[m[K’ was not declared in this scope
+   15 |     [01;31m[Kcooldown_timer_[m[K = nullptr;
+      |     [01;31m[K^~~~~~~~~~~~~~~[m[K
+[01m[K/home/fhs/rv/src/robot_solver/src/solver_node.cpp:[m[K In member function ‘[01m[Kvoid SolverNode::collect_done_callback(robot_interfaces::msg::Target_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/fhs/rv/src/robot_solver/src/solver_node.cpp:45:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kcooldown_timer_[m[K’ was not declared in this scope
+   45 |    if ([01;31m[Kcooldown_timer_[m[K) {
+      |        [01;31m[K^~~~~~~~~~~~~~~[m[K
+
+gmake[2]: *** [CMakeFiles/solver_node.dir/build.make:76：CMakeFiles/solver_node.dir/src/solver_node.cpp.o] 错误 1
+gmake[1]: *** [CMakeFiles/Makefile2:137：CMakeFiles/solver_node.dir/all] 错误 2
+gmake: *** [Makefile:146：all] 错误 2
