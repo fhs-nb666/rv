@@ -19,6 +19,7 @@ public:
 
   TrackerNode() : Node("tracker_node"),
     tf_broadcaster_(std::make_shared<tf2_ros::TransformBroadcaster>(this)),
+    paused_(false),
     static_start_time_(0),
     collected_(false)
   {
@@ -48,6 +49,16 @@ public:
       std::bind(&TrackerNode::observed_callback, this, std::placeholders::_1)
     );
 
+    // subscribe to controller collect start/done so tracker can freeze during collection
+    collect_started_sub_ = this->create_subscription<TargetMsg>(
+      "robot_controller/collect_started", 10,
+      std::bind(&TrackerNode::collect_started_cb, this, std::placeholders::_1)
+    );
+    collect_done_sub_ = this->create_subscription<TargetMsg>(
+      "robot_controller/collect_done", 10,
+      std::bind(&TrackerNode::collect_done_cb, this, std::placeholders::_1)
+    );
+
 
     pub_target_ = this->create_publisher<TargetMsg>("robot_tracker/target", 10);
 
@@ -69,6 +80,8 @@ private:
   rclcpp::Subscription<RobotState>::SharedPtr sub_observed_;
   rclcpp::Publisher<TargetMsg>::SharedPtr pub_target_;
   rclcpp::Subscription<TargetMsg>::SharedPtr hit_sub_;
+  rclcpp::Subscription<TargetMsg>::SharedPtr collect_started_sub_;
+  rclcpp::Subscription<TargetMsg>::SharedPtr collect_done_sub_;
   std::shared_ptr<tf2_ros::TransformBroadcaster> tf_broadcaster_;
   rclcpp_action::Client<Collect>::SharedPtr collect_client_;
   rclcpp::TimerBase::SharedPtr timer_;
@@ -81,6 +94,9 @@ private:
   double static_vel_threshold_;
   double static_time_required_;
   bool require_hit_to_collect_;
+
+  // when true, tracker will freeze and publish stationary target (used during collect)
+  bool paused_;
 
   // State
   rclcpp::Time static_start_time_;
@@ -97,6 +113,7 @@ private:
   double pending_max_wait_; // optional cap to avoid waiting forever
 
   void observed_callback(const RobotState::SharedPtr msg) {
+    if (paused_) return;
     Eigen::Vector2d meas(msg->x, msg->y);
     // Use message timestamp to compute dt between measurements
     rclcpp::Time t = msg->header.stamp;
@@ -117,6 +134,11 @@ private:
   void timer_callback() {
     auto state = kf_->state();
     double x = state(0), y = state(1), vx = state(2), vy = state(3);
+    // If paused (during collection), publish stationary velocities
+    if (paused_) {
+      vx = 0.0;
+      vy = 0.0;
+    }
 
     // Publish target state
     TargetMsg target;
@@ -260,6 +282,18 @@ private:
     } else {
       RCLCPP_DEBUG(this->get_logger(), "Already collected; ignoring hit");
     }
+  }
+
+  void collect_started_cb(const TargetMsg::SharedPtr /*msg*/) {
+    RCLCPP_INFO(this->get_logger(), "Collect started: pausing tracker outputs");
+    paused_ = true;
+  }
+
+  void collect_done_cb(const TargetMsg::SharedPtr /*msg*/) {
+    RCLCPP_INFO(this->get_logger(), "Collect done: resuming tracker outputs");
+    paused_ = false;
+    // Reset last observation time to avoid large dt on resume
+    last_obs_time_ = this->now();
   }
 
 };
