@@ -1,0 +1,20 @@
+[0.562s] Invoking command in '/home/fhs/rv/src/robot_bringup': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/fhs/rv/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fhs/rv/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /home/fhs/rv/build/robot_bringup/build install --record /home/fhs/rv/build/robot_bringup/install.log --single-version-externally-managed install_data
+[0.758s] running egg_info
+[0.760s] writing ../../build/robot_bringup/robot_bringup.egg-info/PKG-INFO
+[0.761s] writing dependency_links to ../../build/robot_bringup/robot_bringup.egg-info/dependency_links.txt
+[0.761s] writing entry points to ../../build/robot_bringup/robot_bringup.egg-info/entry_points.txt
+[0.761s] writing requirements to ../../build/robot_bringup/robot_bringup.egg-info/requires.txt
+[0.761s] writing top-level names to ../../build/robot_bringup/robot_bringup.egg-info/top_level.txt
+[0.762s] reading manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[0.763s] writing manifest file '../../build/robot_bringup/robot_bringup.egg-info/SOURCES.txt'
+[0.763s] running build
+[0.763s] running build_py
+[0.763s] running install
+[0.763s] running install_lib
+[0.764s] running install_data
+[0.764s] running install_egg_info
+[0.768s] removing '/home/fhs/rv/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info' (and everything under it)
+[0.768s] Copying ../../build/robot_bringup/robot_bringup.egg-info to /home/fhs/rv/install/robot_bringup/lib/python3.10/site-packages/robot_bringup-0.0.0-py3.10.egg-info
+[0.768s] running install_scripts
+[0.786s] writing list of installed files to '/home/fhs/rv/build/robot_bringup/install.log'
+[0.812s] Invoked command in '/home/fhs/rv/src/robot_bringup' returned '0': CONDA_PROMPT_MODIFIER=(base) PYTHONPATH=/home/fhs/rv/build/robot_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/fhs/rv/install/robot_bringup/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/robot_bringup build --build-base /home/fhs/rv/build/robot_bringup/build install --record /home/fhs/rv/build/robot_bringup/install.log --single-version-externally-managed install_data

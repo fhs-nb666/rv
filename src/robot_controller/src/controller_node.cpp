@@ -118,7 +118,7 @@ void ControllerNode::handle_accepted(
             collect_done_pub_->publish(done_msg);
 
             goal_handle->succeed(result_msg);
-            RCLCPP_INFO(this->get_logger(), "Collect succeeded: micro robot at %.2f,%.2f", robot_x, robot_y);
+            RCLCPP_INFO(this->get_logger(), "Collect succeeded: micro robot at x = %.2f, y = %.2f", robot_x, robot_y);
         } else {
             goal_handle->abort(result_msg);
             RCLCPP_WARN(this->get_logger(), "Collect aborted.");
